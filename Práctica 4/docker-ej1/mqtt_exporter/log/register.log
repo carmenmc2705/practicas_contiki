@@ -1,0 +1,2372 @@
+INFO:[mqtt-exporter]:Created counter for message number
+INFO:[mqtt-exporter]:Created gauge for temperature
+DEBUG:[mqtt-exporter]: Connecting to Mosquitto container 
+DEBUG:[mqtt-exporter]:Address: mosquitto
+DEBUG:[mqtt-exporter]:Port: 1883
+INFO:[mqtt-exporter]: Connected with result code: Success
+INFO:[mqtt-exporter]:Serial Port /dev/ACM0 is opened
+DEBUG:[mqtt-exporter]:Serial Data: 82.85
+INFO:[mqtt-exporter]: [Topic: temp_F] b'82.85'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 82.85
+INFO:[mqtt-exporter]:Payload 82.85
+DEBUG:[mqtt-exporter]:Serial Data: 82.85
+INFO:[mqtt-exporter]: [Topic: temp_F] b'82.85'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 82.85
+INFO:[mqtt-exporter]:Payload 82.85
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 82.85
+INFO:[mqtt-exporter]: [Topic: temp_F] b'82.85'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 82.85
+INFO:[mqtt-exporter]:Payload 82.85
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.30
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.3'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.3
+INFO:[mqtt-exporter]:Payload 83.3
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 85.10
+INFO:[mqtt-exporter]: [Topic: temp_F] b'85.1'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 85.1
+INFO:[mqtt-exporter]:Payload 85.1
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 85.10
+INFO:[mqtt-exporter]: [Topic: temp_F] b'85.1'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 85.1
+INFO:[mqtt-exporter]:Payload 85.1
+DEBUG:[mqtt-exporter]:Serial Data: 85.10
+INFO:[mqtt-exporter]: [Topic: temp_F] b'85.1'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 85.1
+INFO:[mqtt-exporter]:Payload 85.1
+DEBUG:[mqtt-exporter]:Serial Data: 85.10
+INFO:[mqtt-exporter]: [Topic: temp_F] b'85.1'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 85.1
+INFO:[mqtt-exporter]:Payload 85.1
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 85.10
+INFO:[mqtt-exporter]: [Topic: temp_F] b'85.1'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 85.1
+INFO:[mqtt-exporter]:Payload 85.1
+DEBUG:[mqtt-exporter]:Serial Data: 85.10
+INFO:[mqtt-exporter]: [Topic: temp_F] b'85.1'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 85.1
+INFO:[mqtt-exporter]:Payload 85.1
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.65
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.65'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.65
+INFO:[mqtt-exporter]:Payload 84.65
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
+DEBUG:[mqtt-exporter]:Serial Data: 84.20
+INFO:[mqtt-exporter]: [Topic: temp_F] b'84.2'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 84.2
+INFO:[mqtt-exporter]:Payload 84.2
+DEBUG:[mqtt-exporter]:Serial Data: 83.75
+INFO:[mqtt-exporter]: [Topic: temp_F] b'83.75'
+DEBUG:[mqtt-exporter]: 	 Topic: temp_F
+DEBUG:[mqtt-exporter]: 	 Payload: 83.75
+INFO:[mqtt-exporter]:Payload 83.75
